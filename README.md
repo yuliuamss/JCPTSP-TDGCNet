@@ -1,2 +1,2 @@
-# JCPTSP-TDGCNet
-Our paper titled "Joint Contrastive Pretraining with Transitional EEG data for Seizure Prediction Using Transformer and Dynamic Graph Convolutional Network" is currently under review. Once the review process is completed, we will organize and upload the code to this repository. Thank you for your attention. 
+# DCMAPNet
+Our paper titled "Demographic-Conditioned Multimodal Fusion of EEG and Speech for Subject-Level MDD Detection" is currently under review. Once the review process is completed, we will organize and upload the code to this repository. Thank you for your attention. 
